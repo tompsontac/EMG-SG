@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>WebSocketSharpFork</id>
+    <version>1.0.4.0</version>
+    <title>WebSocketSharpFork</title>
+    <authors>sta</authors>
+    <owners>sta</owners>
+    <licenseUrl>https://raw.githubusercontent.com/sta/websocket-sharp/master/LICENSE.txt</licenseUrl>
+    <projectUrl>http://sta.github.io/websocket-sharp/</projectUrl>
+    <iconUrl>https://raw.github.com/sta/websocket-sharp/master/websocket-sharp_icon.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>A C# implementation of the WebSocket protocol client and server</description>
+    <releaseNotes />
+    <copyright>© 2010-2016 sta.blockhead</copyright>
+    <tags>WebSocket</tags>
+    <dependencies />
+  </metadata>
+</package>
